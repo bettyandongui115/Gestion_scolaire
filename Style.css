@@ -1,0 +1,331 @@
+/* ===== VARIABLES - COULEURS ÉLÉGANTES ===== */
+:root {
+    --primary: #1a3a5c;        /* Bleu marine profond */
+    --primary-dark: #0f2847;    /* Bleu marine plus foncé */
+    --primary-light: #2a5a8c;   /* Bleu marine clair */
+    --secondary: #8B7355;       /* Bronze / doré */
+    --secondary-light: #c9a96e; /* Doré clair */
+    --gold: #d4a84a;            /* Or */
+    --light: #f8f5f0;           /* Beige clair */
+    --text-dark: #1a1a2e;
+    --text-light: #ffffff;
+    --shadow: rgba(26, 58, 92, 0.2);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    background: #f5f2ed;
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+    background: var(--primary-dark);
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.top-bar .btn-light {
+    color: var(--primary);
+    font-weight: 600;
+    padding: 4px 16px;
+    border-radius: 20px;
+}
+
+/* ===== NAVIGATION ===== */
+.navbar {
+    background: white !important;
+    box-shadow: 0 2px 20px rgba(26, 58, 92, 0.08);
+}
+
+.brand-name {
+    color: var(--primary);
+}
+
+.brand-sub {
+    color: var(--secondary);
+}
+
+.navbar .nav-link {
+    color: var(--text-dark);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--primary);
+    background: rgba(26, 58, 92, 0.06);
+}
+
+/* ===== HERO SECTION - AVEC IMAGE ===== */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 120px 0 80px;
+}
+
+/* Image de fond */
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.hero-bg-image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    filter: blur(6px) brightness(0.85);
+    -webkit-filter: blur(6px) brightness(0.85);
+    transition: filter 0.3s ease;
+}
+
+/* Overlay - Bleu marine avec transparence */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 40, 71, 0.35);
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Badge - Or */
+.hero-badge .badge {
+    padding: 8px 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    border-radius: 30px;
+    background: var(--gold) !important;
+    color: white;
+}
+
+/* Titre */
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: white;
+    text-shadow: 0 2px 30px rgba(0, 0, 0, 0.2);
+}
+
+.hero-title .text-primary {
+    color: var(--gold) !important;
+}
+
+.hero-highlight {
+    position: relative;
+    display: inline-block;
+    color: white;
+}
+
+.hero-highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 100%;
+    height: 12px;
+    background: rgba(212, 168, 74, 0.25);
+    border-radius: 4px;
+    z-index: -1;
+}
+
+/* Sous-titre */
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 500px;
+    line-height: 1.8;
+    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Boutons */
+.hero-buttons .btn-primary {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    box-shadow: 0 8px 30px rgba(212, 168, 74, 0.35);
+}
+
+.hero-buttons .btn-primary:hover {
+    background: #c49a3a;
+    border-color: #c49a3a;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(212, 168, 74, 0.45);
+}
+
+.hero-buttons .btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+}
+
+.hero-buttons .btn-outline-light:hover {
+    background: white;
+    color: var(--primary);
+    border-color: white;
+}
+
+/* Statistiques */
+.hero-stats .stat-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--gold);
+    margin-bottom: 0;
+    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+}
+
+.hero-stats .stat-item p {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Placeholder à droite */
+.hero-image-placeholder {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 40px 30px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+}
+
+.hero-image-placeholder i {
+    color: var(--gold);
+}
+
+.hero-image-placeholder h4 {
+    color: white;
+}
+
+.hero-image-placeholder p {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* ===== SECTION BADGE ===== */
+.section-badge {
+    background: rgba(26, 58, 92, 0.08);
+    color: var(--primary);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+}
+
+.section-title .text-primary {
+    color: var(--primary) !important;
+}
+
+/* ===== PROGRAM CARDS ===== */
+.program-card {
+    background: white;
+    border: 1px solid rgba(26, 58, 92, 0.06);
+}
+
+.program-card:hover {
+    border-color: var(--gold);
+}
+
+.program-icon.bg-primary {
+    background: var(--primary) !important;
+}
+
+.program-icon.bg-success {
+    background: var(--secondary) !important;
+}
+
+.program-icon.bg-info {
+    background: var(--gold) !important;
+}
+
+/* ===== PRICE CARDS ===== */
+.price-card {
+    border: 2px solid #e9ecef;
+}
+
+.price-card.featured {
+    border-color: var(--gold);
+    background: linear-gradient(180deg, #fdf8ef 0%, white 100%);
+}
+
+.price-card .price {
+    color: var(--primary);
+}
+
+.popular-badge {
+    background: var(--gold);
+}
+
+.price-features li i {
+    color: var(--gold);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: var(--primary-dark);
+}
+
+.footer-brand .brand-name {
+    color: white;
+}
+
+.footer-brand .brand-sub {
+    color: var(--gold);
+}
+
+.footer-social a:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-stats .stat-item h3 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-stats .stat-item h3 {
+        font-size: 1.8rem;
+    }
+}

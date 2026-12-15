@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Check parent auth",
+			"type": "shell",
+			"command": "php -d display_errors=1 -r \"require 'database.php'; $stmt = $pdo->query('SELECT id_parent, matricule, nom, prenom, mot_de_passe, actif, id_role FROM parents_tuteurs ORDER BY id_parent DESC LIMIT 5'); $rows = $stmt->fetchAll(); echo json_encode($rows, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE), PHP_EOL;\"",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "none"
+		}
+	]
+}
